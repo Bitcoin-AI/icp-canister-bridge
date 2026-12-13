@@ -1,5 +1,7 @@
 # ICP Canister Bridge Project SENFINA 
 
+[Open Senfin](https://vue2j-giaaa-aaaam-ab4bq-cai.icp0.io/) · [Devpost submission](https://devpost.com/software/icp-canister-bridge)
+
 ## Introduction
 The ICP Canister Bridge is a groundbreaking project that bridges the gap between the Ethereum Virtual Machine (EVM) compatible chains and the Lightning Network, using the Internet Computer Protocol (ICP) stack. This bridge is designed to facilitate seamless swaps of satoshis between the Lightning Network and EVM-compatible chains, providing a secure and efficient transactional framework.
 
